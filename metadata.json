@@ -1,0 +1,5 @@
+{
+  "name": "HydroGuard: Smart Water Flow Monitor",
+  "description": "A real-time monitoring system for water pipe sensors. Detects flow interruptions and alerts the central junction with precise location data.",
+  "requestFramePermissions": []
+}
